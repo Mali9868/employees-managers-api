@@ -1,0 +1,8 @@
+{
+  "name": "employees-exercise",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js",
+  "scripts": { "start": "nodemon app.js" },
+  "dependencies": { "express": "^5.1.0", "nodemon": "^3.1.10" }
+}
